@@ -10,7 +10,7 @@
 
 **DJNORBERT**: music bot for Discord and Root
 
-**[Training website](https://pietrusheq.github.io/trng/)**: in beta
+**[Kuźnia Formy](https://pietrusheq.github.io/kuznia_trng/)**: home workout tracker & timer
 
 <br/>
 
